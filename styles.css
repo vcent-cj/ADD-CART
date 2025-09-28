@@ -1,0 +1,21 @@
+.card{
+    width: 200px;
+    height:290px;
+    border: 2px solid #ccc;
+    text-align: center;
+    border-radius: 10px;
+}
+img{
+z-index:-99;
+border-top-right-radius:8px;
+border-top-left-radius:10px;
+border-top:15px;
+}
+.cart{
+    width: 150px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: lightgreen;
+    cursor: pointer;
+}
